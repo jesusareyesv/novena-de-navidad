@@ -8,7 +8,17 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # El repo usa hashes SHA-256 y actions/checkout solo crea repos SHA-1
+      # ("couldn't find remote ref <hash>"), así que se descarga a mano.
+      - name: Descargar el repo (SHA-256)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"
+          AUTH=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic ${AUTH}" fetch --depth 1 origin "${GITHUB_SHA}"
+          git checkout FETCH_HEAD
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"

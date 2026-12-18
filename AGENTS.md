@@ -58,6 +58,10 @@ python3 scripts/build_json.py --check
 for f in $(git ls-files '*.md'); do d=$(dirname "$f"); grep -o '](\([^)#]*\.md\))' "$f" | sed 's/^](//; s/)$//' | while read -r l; do [ -f "$d/$l" ] || echo "ROTO: $f -> $l"; done; done
 ```
 
+## Ojo: el repo usa hashes SHA-256
+
+El repo se creó con `--object-format=sha256` (los hashes de commit tienen 64 caracteres). Por eso **`actions/checkout` no funciona** ("couldn't find remote ref"): el workflow descarga el repo a mano con `git init --object-format=sha256`. Cualquier workflow nuevo tiene que hacer lo mismo.
+
 ## Commits
 
 Mensajes en español, cortos y descriptivos. Sin líneas `Co-Authored-By` de asistentes de IA.
