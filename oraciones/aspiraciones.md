@@ -1,5 +1,7 @@
 # Aspiraciones para la venida del Niño
 
+*También conocidas como «Gozos»*
+
 <!-- Librillo, pp. 5–10. Se pueden cantar o rezar; todos responden el estribillo. -->
 
 Dulce Jesús mío,\

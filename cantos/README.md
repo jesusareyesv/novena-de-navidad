@@ -4,9 +4,12 @@ Villancicos para cantar al final de cada día de la novena (o en cualquier momen
 
 | Canto | Notas |
 |---|---|
-| [Tutaina](tutaina.md) | Tradicional, con una estrofa añadida a mano |
-| [Vamos, pastores](vamos-pastores.md) | Tradicional |
-| [El Tamborilero](el-tamborilero.md) | Solo enlace (letra con derechos de autor) |
+| [Tutaina](tutaina.md) | Del librillo · con una estrofa añadida a mano |
+| [Vamos, pastores](vamos-pastores.md) | Del librillo |
+| [El Tamborilero](el-tamborilero.md) | Del librillo · solo enlace (letra con derechos de autor) |
+| [Noche de paz](noche-de-paz.md) | Agregado · tradicional |
+| [Los peces en el río](los-peces-en-el-rio.md) | Agregado · tradicional |
+| [Campana sobre campana](campana-sobre-campana.md) | Agregado · tradicional |
 
 Las [Aspiraciones para la venida del Niño](../oraciones/aspiraciones.md) («Ven a nuestras almas») también se suelen cantar.
 

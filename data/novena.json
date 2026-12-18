@@ -479,6 +479,7 @@
       "paginas": "5–10",
       "nota": "Se pueden cantar o rezar; todos responden el estribillo.",
       "titulo": "Aspiraciones para la venida del Niño",
+      "subtitulo": "También conocidas como «Gozos»",
       "bloques": [
         {
           "tipo": "estrofa",
@@ -953,6 +954,71 @@
     }
   },
   "cantos": {
+    "campana-sobre-campana": {
+      "id": "campana-sobre-campana",
+      "archivo": "cantos/campana-sobre-campana.md",
+      "titulo": "Campana sobre campana",
+      "subtitulo": "Villancico tradicional (no viene en el librillo)",
+      "bloques": [
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Campana sobre campana,",
+            "y sobre campana una,",
+            "asómate a la ventana,",
+            "verás al Niño en la cuna."
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [],
+          "estribillo": [
+            "Belén, campanas de Belén,",
+            "que los ángeles tocan,",
+            "¿qué nuevas me traéis?"
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Recogido tu rebaño,",
+            "¿adónde vas, pastorcillo?",
+            "Voy a llevar al portal",
+            "requesón, manteca y vino."
+          ]
+        },
+        {
+          "tipo": "repetir_estribillo",
+          "texto": "Belén, campanas de Belén…"
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Campana sobre campana,",
+            "y sobre campana dos,",
+            "asómate a esa ventana,",
+            "porque está naciendo Dios."
+          ]
+        },
+        {
+          "tipo": "repetir_estribillo",
+          "texto": "Belén, campanas de Belén…"
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Caminando a medianoche,",
+            "¿dónde caminas, pastor?",
+            "Le llevo al Niño que nace,",
+            "como a Dios, mi corazón."
+          ]
+        },
+        {
+          "tipo": "repetir_estribillo",
+          "texto": "Belén, campanas de Belén…"
+        }
+      ]
+    },
     "el-tamborilero": {
       "id": "el-tamborilero",
       "archivo": "cantos/el-tamborilero.md",
@@ -980,6 +1046,104 @@
         {
           "tipo": "parrafo",
           "texto": "Empieza: «El camino que lleva a Belén…»"
+        }
+      ]
+    },
+    "los-peces-en-el-rio": {
+      "id": "los-peces-en-el-rio",
+      "archivo": "cantos/los-peces-en-el-rio.md",
+      "titulo": "Los peces en el río",
+      "subtitulo": "Villancico tradicional (no viene en el librillo)",
+      "bloques": [
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "La Virgen se está peinando",
+            "entre cortina y cortina;",
+            "los cabellos son de oro",
+            "y el peine de plata fina."
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [],
+          "estribillo": [
+            "Pero mira cómo beben",
+            "los peces en el río,",
+            "pero mira cómo beben",
+            "por ver a Dios nacido.",
+            "Beben y beben",
+            "y vuelven a beber",
+            "los peces en el río",
+            "por ver a Dios nacer."
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "La Virgen lava pañales",
+            "y los tiende en el romero;",
+            "los pajarillos cantando",
+            "y el romero floreciendo."
+          ]
+        },
+        {
+          "tipo": "repetir_estribillo",
+          "texto": "Pero mira cómo beben…"
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "La Virgen está lavando",
+            "con un poquito de jabón;",
+            "se le picaron las manos,",
+            "manos de mi corazón."
+          ]
+        },
+        {
+          "tipo": "repetir_estribillo",
+          "texto": "Pero mira cómo beben…"
+        }
+      ]
+    },
+    "noche-de-paz": {
+      "id": "noche-de-paz",
+      "archivo": "cantos/noche-de-paz.md",
+      "titulo": "Noche de paz",
+      "subtitulo": "Villancico tradicional (no viene en el librillo)",
+      "bloques": [
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Noche de paz, noche de amor,",
+            "todo duerme en derredor.",
+            "Entre los astros que esparcen su luz,",
+            "bella anunciando al niñito Jesús,",
+            "brilla la estrella de paz,",
+            "brilla la estrella de paz."
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Noche de paz, noche de amor,",
+            "oye humilde el fiel pastor",
+            "coros celestes que anuncian salud,",
+            "gracias y glorias en gran plenitud,",
+            "por nuestro buen Redentor,",
+            "por nuestro buen Redentor."
+          ]
+        },
+        {
+          "tipo": "estrofa",
+          "versos": [
+            "Noche de paz, noche de amor,",
+            "ved qué bello resplandor",
+            "luce en el rostro del Niño Jesús,",
+            "en el pesebre, del mundo la luz,",
+            "astro de eterno fulgor,",
+            "astro de eterno fulgor."
+          ]
         }
       ]
     },

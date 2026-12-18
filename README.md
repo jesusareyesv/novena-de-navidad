@@ -40,9 +40,3 @@ scripts/          build_json.py: regenera el JSON a partir de los .md
 - Se transcribió de fotos del librillo. Cada archivo indica en un comentario (`<!-- pp. … -->`) de qué páginas viene, para poder cotejarlo.
 - Se corrigieron las erratas evidentes de imprenta y se agregaron los signos de apertura (¡ ¿). El lenguaje original (vos, vuestro…) se respetó.
 - La letra de *El Tamborilero* tiene derechos de autor, así que solo se enlaza.
-
-## 📝 Pendientes
-
-- [ ] Pedirle a mamá fotos de los villancicos de las páginas posteriores a la 32 (tres fotos salieron oscuras).
-- [ ] Agregar los Gozos, si la familia los reza.
-- [ ] Publicar con GitHub Pages para leerlo más cómodo desde el teléfono.
